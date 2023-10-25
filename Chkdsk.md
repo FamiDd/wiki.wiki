@@ -2,7 +2,7 @@
 
 *Командата chkdsk сканира локалната файлова система и метаданните за грешки. Синтаксисът за проверка на диск е:*
 
-**chkdsk ``volume`` ``options``**
+**chkdsk ``<volume>`` ``options``**
 
 ![image](https://github.com/FamiDd/wiki/assets/136002211/10f798b1-e8b6-4e3a-8b33-1952212bc3c3)
 
