@@ -1,4 +1,4 @@
-# net user
+# Net User
 
 ![Netuser](https://github.com/Evtimov-cpu/swu/assets/119589756/8fafb86a-e1f1-46ba-be56-a69ca247aba5)
 
