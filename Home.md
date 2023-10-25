@@ -1,14 +1,14 @@
 **Username:** Fatime Ismail
 
-**years:** 21 ago.
+**years:** 21 години.
 
-**Bio:** Student
+**Bio:** Студент
 
-**Location:** Ortsevo, Bulgaria
+**Location:** Орцево, България
 
 **Email:** famidd@abv.bg
 
 **Instagram:** _fattmyy_
 
 **About Me:**
-Hi there! I'm Fatime Ismail, an IT Student in Blagoevgrad, Bulgaria.
+Здрасти! Аз съм Фатиме Исмаил, студент по информационни технологии в Благоевград, България.
