@@ -11,7 +11,7 @@
 
 ![image](https://github.com/FamiDd/wiki/assets/136002211/cf6195d1-ea34-4806-b33d-1feebdd2b76d)
 
-*To change the location to a different disk, add the __/d__ option before the path. For example, to change to disk S:\ use:*
+*За да промените местоположението на друг диск, добавете опцията __/d__ преди пътя. Например, за да промените на диск S:\ използвайте:*
 
 > **cd /d S:**
 
